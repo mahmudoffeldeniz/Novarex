@@ -1,0 +1,977 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f5f7;
+  color: #20242b;
+  font-family: Arial, sans-serif;
+}
+
+.orca-header {
+  height: 76px;
+  background: #111820;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.orca-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.orca-logo {
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  background: #d6aa54;
+  color: #111820;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.orca-brand strong {
+  display: block;
+  font-size: 21px;
+  letter-spacing: 3px;
+}
+
+.orca-brand small {
+  display: block;
+  color: #a4abb3;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 3px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-email {
+  font-size: 13px;
+  color: #ddd;
+}
+
+.login-btn,
+.logout-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.login-btn {
+  background: #d6aa54;
+  color: #111820;
+}
+
+.logout-btn {
+  background: #333d48;
+  color: white;
+}
+
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+  padding: 25px 0;
+}
+
+.car-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e8e9ec;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.car-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.car-image {
+  height: 190px;
+  background: #e9edf1;
+  overflow: hidden;
+}
+
+.car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.car-placeholder {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #929ba5;
+  gap: 8px;
+}
+
+.car-placeholder span {
+  font-size: 42px;
+}
+
+.car-content {
+  padding: 18px;
+}
+
+.car-content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 18px;
+}
+
+.expense-heading {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  color: #69717c;
+  margin-bottom: 12px;
+}
+
+.expense-heading span:last-child {
+  background: #f0f1f3;
+  padding: 3px 9px;
+  border-radius: 20px;
+}
+
+.expense-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f1f3;
+  padding-bottom: 9px;
+}
+
+.expense-item strong {
+  color: #1c8057;
+  white-space: nowrap;
+}
+
+.no-expenses {
+  color: #9aa1a9;
+  font-size: 13px;
+}
+
+.car-footer {
+  margin-top: 20px;
+  padding-top: 13px;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.car-footer > span {
+  color: #9299a2;
+  font-size: 11px;
+}
+
+.car-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.car-actions button {
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  padding: 6px 11px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.car-actions button:first-child {
+  color: #2673c9;
+}
+
+.car-actions button:last-child {
+  color: #d44848;
+}
+
+@media (max-width: 600px) {
+  .orca-header {
+    padding: 0 15px;
+  }
+
+  .user-email {
+    display: none;
+  }
+
+  .car-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ===== NOVAREX BRAND DESIGN ===== */
+
+.novarex-header {
+  height: 82px;
+  padding: 0 5%;
+  background: #090b0f;
+  border-bottom: 1px solid rgba(201,164,92,.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 100;
+}
+
+.novarex-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.novarex-logo {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg,#e6c47c,#a77c35);
+  color: #090b0f;
+  font-size: 29px;
+  font-weight: 900;
+  border-radius: 11px;
+  box-shadow: 0 4px 18px rgba(201,164,92,.2);
+}
+
+.novarex-brand-text h2 {
+  color: #f5f1e8;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.novarex-brand-text span {
+  display: block;
+  color: #c9a45c;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+.novarex-header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.novarex-user {
+  color: #ddd;
+  font-size: 13px;
+}
+
+.novarex-login,
+.novarex-logout {
+  border: 1px solid #c9a45c;
+  border-radius: 7px;
+  padding: 11px 23px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.novarex-login {
+  background: #c9a45c;
+  color: #090b0f;
+}
+
+.novarex-login:hover {
+  background: #e6c47c;
+  transform: translateY(-2px);
+}
+
+.novarex-logout {
+  background: transparent;
+  color: #c9a45c;
+}
+
+.novarex-logout:hover {
+  background: #c9a45c;
+  color: #090b0f;
+}
+
+@media(max-width:600px) {
+  .novarex-header {
+    padding: 0 15px;
+    height: 72px;
+  }
+
+  .novarex-brand-text h2 {
+    font-size: 19px;
+  }
+
+  .novarex-brand-text span {
+    font-size: 7px;
+  }
+
+  .novarex-user {
+    display: none;
+  }
+}
+
+/* ========================================
+   NOVAREX — PREMIUM BLACK & GOLD FLEET
+======================================== */
+
+:root {
+  --nv-background: #090b0e;
+  --nv-card: #14161b;
+  --nv-gold: #c9a45c;
+  --nv-border: #292a2e;
+  --nv-text: #f5f5f5;
+  --nv-muted: #92959d;
+}
+
+html,
+body,
+#root {
+  background: #090b0e !important;
+  color: #f5f5f5;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090b0e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #51432d;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a45c;
+}
+
+/* Fleet section */
+
+.nv-fleet {
+  position: relative;
+  min-height: 500px;
+  padding: 80px 0 100px;
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(201, 164, 92, 0.05),
+      transparent 40%
+    ),
+    #090b0e;
+  border-top: 1px solid rgba(201, 164, 92, 0.12);
+}
+
+.nv-fleet-container {
+  width: 100%;
+  max-width: 1440px;
+  padding: 0 6%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* Section header */
+
+.nv-fleet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.nv-fleet-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #c9a45c;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.nv-fleet-eyebrow span {
+  display: inline-block;
+  width: 30px;
+  height: 1px;
+  background: #c9a45c;
+}
+
+.nv-fleet-heading h2 {
+  color: #ffffff;
+  font-size: clamp(32px, 4vw, 54px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin: 0 0 12px;
+}
+
+.nv-fleet-heading h2 span {
+  color: #c9a45c;
+}
+
+.nv-fleet-heading p {
+  color: #92959d;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Add car button */
+
+.nv-add-car {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 24px;
+  border: 1px solid #c9a45c;
+  border-radius: 8px;
+  background: linear-gradient(
+    135deg,
+    #b18a42,
+    #e7ce98
+  );
+  color: #090b0e;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nv-add-car:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 35px rgba(201, 164, 92, 0.2);
+  background: #e7ce98;
+}
+
+.nv-add-icon {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+/* Collection toolbar */
+
+.nv-fleet-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.nv-fleet-count {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #c9a45c;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.nv-fleet-count-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #c9a45c;
+  box-shadow: 0 0 12px #c9a45c;
+}
+
+.nv-fleet-line {
+  height: 1px;
+  flex: 1;
+  background: #292a2e;
+}
+
+.nv-fleet-view {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #777a82;
+  white-space: nowrap;
+}
+
+/* Responsive car grid */
+
+.nv-fleet .car-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+/* Car card */
+
+.nv-fleet .car-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  background: #14161b;
+  color: #ffffff;
+  border: 1px solid #2b2d32;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.nv-fleet .car-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(201, 164, 92, 0.7);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Car image */
+
+.nv-fleet .car-image {
+  position: relative;
+  height: 230px;
+  width: 100%;
+  overflow: hidden;
+  background: #101216;
+}
+
+.nv-fleet .car-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.nv-fleet .car-card:hover .car-image img {
+  transform: scale(1.06);
+}
+
+.nv-fleet .car-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(9, 11, 14, 0.4),
+    transparent 40%
+  );
+  pointer-events: none;
+}
+
+/* Image placeholder */
+
+.nv-fleet .car-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #92959d;
+  background: radial-gradient(
+    circle,
+    #27231b,
+    #101216
+  );
+}
+
+.nv-fleet .car-placeholder span {
+  font-size: 45px;
+}
+
+.nv-fleet .car-placeholder small {
+  font-size: 12px;
+}
+
+/* Car content */
+
+.nv-fleet .car-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px;
+  background: transparent;
+}
+
+.nv-fleet .car-content h3 {
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 22px;
+  overflow-wrap: anywhere;
+}
+
+/* Expenses */
+
+.nv-fleet .expense-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 12px;
+  margin-bottom: 10px;
+  background: rgba(201, 164, 92, 0.06);
+  border: 1px solid rgba(201, 164, 92, 0.15);
+  border-radius: 8px;
+}
+
+.nv-fleet .expense-heading > span:first-child {
+  color: #a4a6ad;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.nv-fleet .expense-heading > span:last-child {
+  color: #e1c17e;
+  background: transparent;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 0;
+}
+
+.nv-fleet .expense-list {
+  max-height: 240px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.nv-fleet .expense-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 2px;
+  border-bottom: 1px solid #292b30;
+  background: transparent;
+  color: #c1c3c9;
+  font-size: 13px;
+}
+
+.nv-fleet .expense-item strong {
+  color: #c9a45c;
+  font-size: 13px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.nv-fleet .expense-item small {
+  color: #777b84 !important;
+}
+
+.nv-fleet .no-expenses {
+  padding: 20px 0;
+  color: #777b84;
+  font-size: 13px;
+}
+
+/* Card footer */
+
+.nv-fleet .car-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-top: 1px solid #292b30;
+  padding-top: 18px;
+  margin-top: auto;
+  background: transparent;
+}
+
+.nv-fleet .car-footer > span {
+  color: #777b84;
+  font-size: 11px;
+}
+
+/* Edit and delete buttons */
+
+.nv-fleet .car-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.nv-fleet .car-actions button {
+  padding: 9px 15px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.nv-fleet .car-actions button:first-child {
+  border: 1px solid rgba(201, 164, 92, 0.5);
+  background: rgba(201, 164, 92, 0.07);
+  color: #c9a45c;
+}
+
+.nv-fleet .car-actions button:first-child:hover {
+  background: #c9a45c;
+  color: #090b0e;
+}
+
+.nv-fleet .car-actions button:last-child {
+  border: 1px solid rgba(220, 90, 90, 0.25);
+  background: rgba(220, 90, 90, 0.05);
+  color: #e08080;
+}
+
+.nv-fleet .car-actions button:last-child:hover {
+  background: #a93434;
+  color: #ffffff;
+  border-color: #a93434;
+}
+
+/* Empty state */
+
+.nv-empty {
+  text-align: center;
+  padding: 70px 20px;
+  border: 1px dashed #38332a;
+  border-radius: 14px;
+}
+
+.nv-empty > span {
+  display: block;
+  font-size: 55px;
+  color: #c9a45c;
+  margin-bottom: 15px;
+}
+
+.nv-empty h3 {
+  color: #ffffff;
+  font-size: 22px;
+}
+
+.nv-empty p {
+  color: #92959d;
+  font-size: 14px;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+  .nv-fleet {
+    padding: 60px 0 80px;
+  }
+
+  .nv-fleet-container {
+    padding: 0 5%;
+  }
+
+  .nv-fleet .car-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+  .nv-fleet {
+    padding: 40px 0 60px;
+  }
+
+  .nv-fleet-container {
+    padding: 0 20px;
+  }
+
+  .nv-fleet-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    margin-bottom: 25px;
+  }
+
+  .nv-fleet-heading h2 {
+    font-size: 35px;
+  }
+
+  .nv-fleet-heading p {
+    font-size: 13px;
+  }
+
+  .nv-add-car {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .nv-fleet-view {
+    display: none;
+  }
+
+  .nv-fleet .car-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .nv-fleet .car-image {
+    height: 220px;
+  }
+
+  .nv-fleet .car-content {
+    padding: 18px;
+  }
+
+  .nv-fleet .car-content h3 {
+    font-size: 22px;
+  }
+
+  .nv-fleet .car-footer {
+    gap: 12px;
+  }
+}
+
+.nv-fleet button:focus-visible {
+  outline: 2px solid #e7ce98;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nv-fleet *,
+  .nv-fleet *::before,
+  .nv-fleet *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* NOVAREX — FINAL COLOR FIX */
+
+.novarex-app {
+  min-height: 100vh;
+  background: #090b0e;
+}
+
+.nv-fleet {
+  background: #090b0e !important;
+}
+
+.nv-fleet .car-card {
+  background: #14161b !important;
+  color: #ffffff !important;
+  border: 1px solid #303037 !important;
+}
+
+.nv-fleet .car-content {
+  background: #14161b !important;
+  color: #ffffff !important;
+}
+
+.nv-fleet .car-content h3 {
+  color: #ffffff !important;
+}
+
+.nv-fleet .expense-heading {
+  background: rgba(201, 164, 92, 0.07) !important;
+  color: #c9a45c !important;
+}
+
+.nv-fleet .expense-heading span:first-child {
+  color: #a4a6ad !important;
+}
+
+.nv-fleet .expense-heading span:last-child {
+  background: transparent !important;
+  color: #e1c17e !important;
+}
+
+.nv-fleet .expense-item {
+  background: transparent !important;
+  color: #c1c3c9 !important;
+  border-bottom: 1px solid #292b30 !important;
+}
+
+.nv-fleet .expense-item strong {
+  color: #c9a45c !important;
+}
+
+.nv-fleet .car-footer {
+  background: transparent !important;
+  border-color: #292b30 !important;
+}
+
+.nv-fleet .car-actions button:first-child {
+  background: rgba(201, 164, 92, 0.08) !important;
+  color: #c9a45c !important;
+  border: 1px solid #77613c !important;
+}
+
+.nv-fleet .car-actions button:first-child:hover {
+  background: #c9a45c !important;
+  color: #090b0e !important;
+}
+
+.nv-fleet .car-actions button:last-child {
+  background: rgba(220, 90, 90, 0.06) !important;
+  color: #e08080 !important;
+  border: 1px solid #573333 !important;
+}
+
+.nv-fleet .car-actions button:last-child:hover {
+  background: #a93434 !important;
+  color: #ffffff !important;
+}
+
+.nv-fleet .nv-add-car {
+  background: linear-gradient(
+    135deg,
+    #b18a42,
+    #e7ce98
+  ) !important;
+
+  color: #090b0e !important;
+  border: 1px solid #c9a45c !important;
+}
+
+/* Hero ilə eyni fon */
+
+.nv-hero {
+  background-color: #090b0e;
+}

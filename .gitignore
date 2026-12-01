@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+.env
+.env.*
+*.bak
+
+backend/data.json
+backend/data-backup.json
+backend/uploads/
+backend/reset-password.js
