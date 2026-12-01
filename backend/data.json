@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "id": "984f35fb-f677-4a8e-8366-15c615d87369",
+      "email": "admin",
+      "password": "$2a$10$Hu6i6T8Q/AZmFQI.oSX2Q.hr8hTuHnIuhze31vG3rJTjoT8Fzfrx."
+    }
+  ],
+  "cars": [
+    {
+      "id": "79dfda92-73ab-4527-bfdc-56106e7d675a",
+      "title": "Changan",
+      "expenses": "[{\"id\":\"1796134310043-0.49394770094167983\",\"title\":\"Tekerler\",\"amount\":120,\"createdAt\":\"2026-12-01T14:12:33.239Z\"},{\"id\":\"1796134321919-0.7083596090593637\",\"title\":\"Parlofqa\",\"amount\":80,\"createdAt\":\"2026-12-01T14:12:33.239Z\"},{\"id\":\"1796134334682-0.8344798050013713\",\"title\":\"Bezin\",\"amount\":50,\"createdAt\":\"2026-12-01T14:12:33.239Z\"}]",
+      "imageUrl": "/uploads/1796134353248-94y5v2.webp",
+      "ownerId": "984f35fb-f677-4a8e-8366-15c615d87369",
+      "createdAt": "2026-12-01T14:12:33.250Z"
+    },
+    {
+      "id": "956cd843-a1cb-4b71-b072-4c95ea0156ae",
+      "title": "Changan",
+      "expenses": "[{\"id\":\"1796134216332-0.3081939314557287\",\"title\":\"Servis\",\"amount\":80,\"createdAt\":\"2026-12-01T14:10:52.688Z\"},{\"id\":\"1796134225276-0.9434007852299052\",\"title\":\"Yag\",\"amount\":40,\"createdAt\":\"2026-12-01T14:10:52.688Z\"},{\"id\":\"1796134232704-0.6929340882953856\",\"title\":\"Benzin\",\"amount\":30,\"createdAt\":\"2026-12-01T14:10:52.688Z\"}]",
+      "imageUrl": "/uploads/1796134252696-koi0uy.jpg",
+      "ownerId": "984f35fb-f677-4a8e-8366-15c615d87369",
+      "createdAt": "2026-12-01T14:10:52.699Z"
+    },
+    {
+      "id": "83a2a6d8-2f5f-4544-b083-e4c490136d9c",
+      "title": "Toyota Camry",
+      "expenses": "[{\"id\":\"1796134147961-0.5061295343600952\",\"title\":\"Servis\",\"amount\":50,\"createdAt\":\"2026-12-01T14:09:34.506Z\"},{\"id\":\"1796134159228-0.06698935652216542\",\"title\":\"Yanacaq\",\"amount\":40,\"createdAt\":\"2026-12-01T14:09:34.506Z\"}]",
+      "imageUrl": "/uploads/1796134174515-ypl48n.avif",
+      "ownerId": "984f35fb-f677-4a8e-8366-15c615d87369",
+      "createdAt": "2026-12-01T14:09:34.517Z"
+    },
+    {
+      "id": "95822d40-32f8-4795-8d99-2738096a7724",
+      "title": "BYD",
+      "expenses": "[{\"id\":\"1796132780539-0.12646342276630984\",\"title\":\"yag\",\"amount\":20,\"createdAt\":\"2026-12-01T13:46:36.741Z\"},{\"id\":\"1796132800748-0.9947604747258418\",\"title\":\"bezin\",\"amount\":30,\"createdAt\":\"2026-12-01T13:47:07.417Z\"}]",
+      "imageUrl": "/uploads/1796132827425-ekr6j9.webp",
+      "ownerId": "984f35fb-f677-4a8e-8366-15c615d87369",
+      "createdAt": "2026-12-01T13:34:12.994Z"
+    },
+    {
+      "id": "92845f28-6215-4ed6-a9e9-79efe28fdc4c",
+      "title": "bmw",
+      "expenses": "[{\"id\":1755890628920,\"title\":\"teker\",\"amount\":40},{\"id\":1755890540449,\"title\":\"yag\",\"amount\":30}]",
+      "imageUrl": "/uploads/1755891535911-gsnbez.jpg",
+      "ownerId": "984f35fb-f677-4a8e-8366-15c615d87369",
+      "createdAt": "2025-08-20T12:58:07.174Z"
+    }
+  ]
+}
