@@ -1,3 +1,4 @@
+import { BACKEND_ORIGIN } from "../services/apiOrigin";
 
 import React from 'react';
 import './Hero.css';
@@ -99,7 +100,7 @@ export default function Hero({ cars = [] }) {
             <img
               key={heroCar.imageUrl}
               className="nv-hero-car"
-              src={`http://localhost:4000${heroCar.imageUrl}`}
+              src={`${BACKEND_ORIGIN}${heroCar.imageUrl}`}
               alt={heroCar.title}
               onError={e => {
                 e.currentTarget.style.display = 'none';

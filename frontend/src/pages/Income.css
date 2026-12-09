@@ -1,0 +1,299 @@
+
+/* =====================================
+   CRAY PARK - INCOME MANAGEMENT
+===================================== */
+
+.cp-income-page {
+  padding-bottom: 25px;
+}
+
+/* DAILY AND MONTHLY OVERVIEW */
+
+.cp-income-overview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.cp-income-overview-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 25px;
+
+  background: linear-gradient(
+    125deg,
+    #252117,
+    #15161b 70%
+  );
+
+  border: 1px solid #493c28;
+  border-radius: 12px;
+
+  color: #d4ad60;
+}
+
+.cp-income-overview-item > svg {
+  flex-shrink: 0;
+}
+
+.cp-income-overview-item span {
+  display: block;
+
+  color: #a4a6af;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.cp-income-overview-item strong {
+  display: block;
+
+  color: #d4ad60;
+  font-size: clamp(20px, 3vw, 30px);
+  font-weight: 700;
+}
+
+/* STATISTICS */
+
+.cp-income-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  border-radius: 10px;
+}
+
+.cp-income-stat-icon.gold {
+  background: rgba(212, 173, 96, 0.1);
+  color: #d4ad60;
+}
+
+.cp-income-stat-icon.green {
+  background: rgba(69, 197, 139, 0.1);
+  color: #45c58b;
+}
+
+.cp-income-stat-icon.red {
+  background: rgba(239, 146, 146, 0.1);
+  color: #ef9292;
+}
+
+.cp-income-stat-icon.blue {
+  background: rgba(103, 154, 245, 0.1);
+  color: #679af5;
+}
+
+/* MONEY COLORS */
+
+.cp-income-green {
+  color: #45c58b !important;
+  font-weight: 600;
+}
+
+.cp-income-debt {
+  color: #ef9292 !important;
+  font-weight: 600;
+}
+
+/* DATE FILTERS */
+
+.cp-income-date-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  min-height: 44px;
+  padding: 8px 12px;
+
+  background: #101116;
+  border: 1px solid #303138;
+  border-radius: 8px;
+}
+
+.cp-income-date-filter span {
+  font-size: 12px;
+  color: #92949e;
+}
+
+.cp-income-date-filter input {
+  min-width: 0;
+
+  background: transparent;
+  border: none;
+  outline: none;
+
+  font-size: 13px;
+  color: #c1c3c9;
+  color-scheme: dark;
+}
+
+.cp-income-date-filter:focus-within {
+  border-color: #d4ad60;
+}
+
+/* NOTICE */
+
+.cp-income-notice {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+
+  padding: 17px;
+  margin-bottom: 20px;
+
+  background: #252117;
+  border: 1px solid #493c28;
+  border-radius: 9px;
+
+  color: #d4ad60;
+  font-size: 13px;
+}
+
+.cp-income-notice span {
+  flex: 1;
+}
+
+/* TABLE */
+
+.cp-income-table {
+  min-width: 1050px;
+}
+
+.cp-income-table th,
+.cp-income-table td {
+  padding: 17px 14px;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.cp-income-page .cray-table-wrapper {
+  overflow-x: auto;
+}
+
+.cp-income-table td strong {
+  color: #f3f3f5;
+  font-size: 13px;
+}
+
+/* PAYMENT STATUS */
+
+.cp-income-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 7px 11px;
+  border-radius: 6px;
+
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cp-income-status > span {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.cp-income-status.paid {
+  background: rgba(69, 197, 139, 0.1);
+  color: #45c58b;
+}
+
+.cp-income-status.partial {
+  background: rgba(212, 173, 96, 0.1);
+  color: #d4ad60;
+}
+
+.cp-income-status.unpaid {
+  background: rgba(239, 146, 146, 0.1);
+  color: #ef9292;
+}
+
+/* MODAL CALCULATIONS */
+
+.cp-income-calculation {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+
+  margin-top: 22px;
+  padding: 18px;
+
+  background: #101116;
+  border: 1px solid #303138;
+  border-radius: 9px;
+}
+
+.cp-income-calculation span {
+  display: block;
+
+  color: #92949e;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.cp-income-calculation strong {
+  display: block;
+  font-size: 15px;
+}
+
+.cp-driver-modal input[readonly] {
+  background: #1c1d23;
+  cursor: default;
+}
+
+.cp-income-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cp-income-page button:focus-visible {
+  outline: 2px solid #d4ad60;
+  outline-offset: 3px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .cp-income-overview {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cp-income-overview-item {
+    padding: 19px;
+  }
+
+  .cp-income-date-filter {
+    flex: 1 1 150px;
+  }
+
+  .cp-income-date-filter input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .cp-income-page .cray-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-income-calculation {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-income-notice {
+    align-items: flex-start;
+  }
+}

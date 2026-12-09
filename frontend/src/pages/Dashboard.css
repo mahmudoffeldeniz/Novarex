@@ -1,0 +1,253 @@
+
+/* ==================================
+   CRAY PARK DASHBOARD
+================================== */
+
+.cp-dashboard-stat {
+  position: relative;
+  overflow: hidden;
+}
+
+.cp-dashboard-stat h2 {
+  color: #f3f3f5;
+}
+
+/* STATISTICS ICONS */
+
+.cp-stat-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+}
+
+.cp-stat-icon.gold {
+  color: #d4ad60;
+  background: rgba(212, 173, 96, 0.1);
+}
+
+.cp-stat-icon.green {
+  color: #45c58b;
+  background: rgba(69, 197, 139, 0.1);
+}
+
+.cp-stat-icon.blue {
+  color: #679af5;
+  background: rgba(103, 154, 245, 0.1);
+}
+
+.cp-stat-icon.purple {
+  color: #ac87ef;
+  background: rgba(172, 135, 239, 0.1);
+}
+
+/* ==================================
+   DASHBOARD PANEL
+================================== */
+
+.cp-dashboard-panel {
+  padding: 24px;
+  margin-bottom: 25px;
+
+  background: #15161b;
+  border: 1px solid #27282e;
+  border-radius: 11px;
+}
+
+.cp-dashboard-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin-bottom: 30px;
+}
+
+.cp-dashboard-panel-header h2 {
+  color: #f3f3f5;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 9px;
+}
+
+.cp-dashboard-panel-header p {
+  color: #92949e;
+  font-size: 13px;
+  margin: 0;
+}
+
+.cp-dashboard-panel-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  color: #d4ad60;
+  background: rgba(212, 173, 96, 0.08);
+  border-radius: 8px;
+}
+
+/* ==================================
+   MONTHLY CHART
+================================== */
+
+.cp-chart {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px;
+
+  padding: 15px 10px 5px;
+}
+
+.cp-chart-column {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cp-chart-value {
+  min-height: 35px;
+  display: flex;
+  align-items: center;
+
+  color: #d4ad60;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.cp-chart-track {
+  width: 100%;
+  height: 200px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  border-bottom: 1px solid #34353c;
+
+  background: repeating-linear-gradient(
+    to top,
+    transparent 0,
+    transparent 39px,
+    #24252c 39px,
+    #24252c 40px
+  );
+}
+
+.cp-chart-bar {
+  width: 55%;
+  max-width: 65px;
+
+  border-radius: 6px 6px 0 0;
+
+  background: linear-gradient(
+    to top,
+    #80612f,
+    #d4ad60
+  );
+
+  transition: height 0.4s ease;
+}
+
+.cp-chart-bar:hover {
+  filter: brightness(1.2);
+}
+
+.cp-chart-label {
+  color: #92949e;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+/* ==================================
+   RECENT EXPENSES
+================================== */
+
+.cp-recent-panel {
+  margin-bottom: 20px;
+}
+
+.cp-view-all {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cp-dashboard-empty {
+  padding: 35px 20px;
+  text-align: center;
+  color: #92949e;
+  font-size: 13px;
+}
+
+/* ==================================
+   RESPONSIVE
+================================== */
+
+@media (max-width: 768px) {
+
+  .cp-dashboard-panel {
+    padding: 18px;
+  }
+
+  .cp-chart {
+    gap: 8px;
+    padding: 10px 0;
+  }
+
+  .cp-chart-track {
+    height: 160px;
+  }
+
+  .cp-chart-value {
+    font-size: 10px;
+  }
+
+  .cp-chart-label {
+    font-size: 11px;
+  }
+
+  .cp-chart-bar {
+    width: 75%;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .cp-dashboard .cray-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-dashboard .cray-stat-top {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .cp-chart {
+    grid-template-columns: repeat(6, minmax(65px, 1fr));
+    overflow-x: auto;
+  }
+
+  .cp-dashboard-panel-header h2 {
+    font-size: 15px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-chart-bar {
+    transition: none;
+  }
+}

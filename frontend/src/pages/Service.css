@@ -1,0 +1,453 @@
+
+/* =====================================
+   CRAY PARK - SERVICE & MAINTENANCE
+===================================== */
+
+.cp-service-page {
+  padding-bottom: 25px;
+}
+
+/* STATISTICS */
+
+.cp-service-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  border-radius: 10px;
+}
+
+.cp-service-stat-icon.gold {
+  color: #d4ad60;
+  background: rgba(212, 173, 96, 0.1);
+}
+
+.cp-service-stat-icon.yellow {
+  color: #e9ad57;
+  background: rgba(233, 173, 87, 0.1);
+}
+
+.cp-service-stat-icon.red {
+  color: #ef9292;
+  background: rgba(239, 146, 146, 0.1);
+}
+
+.cp-service-stat-icon.green {
+  color: #45c58b;
+  background: rgba(69, 197, 139, 0.1);
+}
+
+/* =====================================
+   SERVICE ALERT
+===================================== */
+
+.cp-service-alert {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+
+  padding: 20px;
+  margin-bottom: 24px;
+
+  background: rgba(239, 146, 146, 0.06);
+  border: 1px solid #663c3c;
+  border-radius: 10px;
+
+  color: #ef9292;
+}
+
+.cp-service-alert > svg {
+  flex-shrink: 0;
+}
+
+.cp-service-alert > div {
+  flex: 1;
+}
+
+.cp-service-alert strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.cp-service-alert p {
+  margin: 6px 0 0;
+
+  color: #a4a6af;
+  font-size: 13px;
+}
+
+/* =====================================
+   TABS
+===================================== */
+
+.cp-service-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  padding: 7px;
+  margin-bottom: 20px;
+
+  background: #15161b;
+  border: 1px solid #27282e;
+  border-radius: 10px;
+}
+
+.cp-service-tabs button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 13px 20px;
+
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 7px;
+
+  color: #92949e;
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cp-service-tabs button:hover {
+  color: #d4ad60;
+}
+
+.cp-service-tabs button.active {
+  background: #29241b;
+  border-color: #493c28;
+  color: #d4ad60;
+}
+
+.cp-service-tabs button > span {
+  padding: 3px 8px;
+
+  background: rgba(212, 173, 96, 0.1);
+  border-radius: 5px;
+
+  color: #d4ad60;
+  font-size: 11px;
+}
+
+/* =====================================
+   DATE FILTER
+===================================== */
+
+.cp-service-month {
+  min-height: 44px;
+  max-width: 100%;
+
+  padding: 11px 14px;
+
+  background: #101116;
+  border: 1px solid #303138;
+  border-radius: 8px;
+
+  color: #c1c3c9;
+  font-size: 13px;
+  color-scheme: dark;
+  outline: none;
+}
+
+.cp-service-month:focus {
+  border-color: #d4ad60;
+}
+
+/* =====================================
+   SERVICE TABLE
+===================================== */
+
+.cp-service-table {
+  min-width: 900px;
+}
+
+.cp-service-table td,
+.cp-service-table th {
+  padding: 17px 15px;
+  vertical-align: middle;
+}
+
+.cp-service-page .cray-table-wrapper {
+  overflow-x: auto;
+}
+
+.cp-service-car {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cp-service-car-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+
+  background: #29241b;
+  border: 1px solid #493c28;
+  border-radius: 9px;
+
+  color: #d4ad60;
+}
+
+.cp-service-car strong,
+.cp-service-name strong {
+  display: block;
+
+  color: #f3f3f5;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cp-service-name small {
+  display: block;
+  margin-top: 6px;
+
+  color: #92949e;
+  font-size: 12px;
+}
+
+/* =====================================
+   REMINDER CARDS
+===================================== */
+
+.cp-service-reminders {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cp-service-reminder-card {
+  padding: 20px;
+
+  background: #15161b;
+  border: 1px solid #303138;
+  border-radius: 12px;
+
+  border-left: 3px solid #45c58b;
+}
+
+.cp-service-reminder-card.soon {
+  border-left-color: #d4ad60;
+}
+
+.cp-service-reminder-card.overdue {
+  border-left-color: #ef9292;
+}
+
+.cp-service-reminder-card.unknown {
+  border-left-color: #858790;
+}
+
+.cp-service-reminder-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid #27282e;
+}
+
+.cp-service-reminder-header .cp-service-name {
+  flex: 1;
+  min-width: 100px;
+}
+
+.cp-service-reminder-header .cp-service-name strong {
+  font-size: 15px;
+}
+
+/* STATUS */
+
+.cp-service-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 10px;
+  border-radius: 6px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.cp-service-status.normal {
+  color: #45c58b;
+  background: rgba(69, 197, 139, 0.1);
+}
+
+.cp-service-status.soon {
+  color: #d4ad60;
+  background: rgba(212, 173, 96, 0.1);
+}
+
+.cp-service-status.overdue {
+  color: #ef9292;
+  background: rgba(239, 146, 146, 0.1);
+}
+
+.cp-service-status.unknown {
+  color: #a4a6af;
+  background: #27282e;
+}
+
+/* REMINDER DETAILS */
+
+.cp-service-reminder-details {
+  display: grid;
+  gap: 14px;
+
+  padding: 20px 0;
+}
+
+.cp-service-reminder-details > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cp-service-reminder-details svg {
+  color: #d4ad60;
+  flex-shrink: 0;
+}
+
+.cp-service-reminder-details span {
+  flex: 1;
+
+  color: #92949e;
+  font-size: 12px;
+}
+
+.cp-service-reminder-details strong {
+  color: #f3f3f5;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* REMINDER FOOTER */
+
+.cp-service-reminder-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding-top: 16px;
+
+  border-top: 1px solid #27282e;
+}
+
+.cp-service-reminder-footer span {
+  display: block;
+  margin: 4px 0;
+
+  color: #45c58b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cp-service-reminder-card.soon
+.cp-service-reminder-footer span {
+  color: #d4ad60;
+}
+
+.cp-service-reminder-card.overdue
+.cp-service-reminder-footer span {
+  color: #ef9292;
+}
+
+.cp-service-reminder-card.unknown
+.cp-service-reminder-footer span {
+  color: #a4a6af;
+}
+
+/* =====================================
+   MODAL
+===================================== */
+
+.cp-service-modal {
+  width: min(800px, calc(100% - 30px));
+}
+
+.cp-service-modal input[readonly] {
+  background: #1c1d23;
+  cursor: default;
+}
+
+.cp-service-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cp-service-page button:focus-visible {
+  outline: 2px solid #d4ad60;
+  outline-offset: 3px;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 1100px) {
+
+  .cp-service-reminders {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .cp-service-alert {
+    padding: 15px;
+  }
+
+  .cp-service-tabs button {
+    flex: 1;
+    padding: 12px;
+  }
+
+  .cp-service-month {
+    flex: 1;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .cp-service-page .cray-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-service-tabs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cp-service-reminder-card {
+    padding: 15px;
+  }
+
+  .cp-service-reminder-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}

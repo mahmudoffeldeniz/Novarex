@@ -1,0 +1,376 @@
+
+/* ==================================
+   CRAY PARK - EXPENSE MANAGEMENT
+================================== */
+
+.cp-expenses-page {
+  padding-bottom: 25px;
+}
+
+/* STATISTICS */
+
+.cp-expense-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  border-radius: 10px;
+}
+
+.cp-expense-stat-icon.gold {
+  color: #d4ad60;
+  background: rgba(212, 173, 96, 0.1);
+}
+
+.cp-expense-stat-icon.blue {
+  color: #679af5;
+  background: rgba(103, 154, 245, 0.1);
+}
+
+.cp-expense-stat-icon.purple {
+  color: #ac87ef;
+  background: rgba(172, 135, 239, 0.1);
+}
+
+.cp-expense-stat-icon.green {
+  color: #45c58b;
+  background: rgba(69, 197, 139, 0.1);
+}
+
+/* ==================================
+   ADD EXPENSE PANEL
+================================== */
+
+.cp-expense-add-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  padding: 22px;
+  margin-bottom: 24px;
+
+  background: linear-gradient(
+    120deg,
+    rgba(212, 173, 96, 0.06),
+    #15161b 65%
+  );
+
+  border: 1px solid #403729;
+  border-radius: 11px;
+}
+
+.cp-expense-add-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.cp-expense-add-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+
+  background: rgba(212, 173, 96, 0.1);
+  border: 1px solid #493c28;
+  border-radius: 10px;
+
+  color: #d4ad60;
+}
+
+.cp-expense-add-info h3 {
+  color: #f3f3f5;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.cp-expense-add-info p {
+  color: #92949e;
+  font-size: 12px;
+  margin: 0;
+}
+
+.cp-expense-add-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ==================================
+   FILTER TOOLBAR
+================================== */
+
+.cp-expense-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  padding: 15px;
+  margin-bottom: 18px;
+
+  background: #15161b;
+  border: 1px solid #27282e;
+  border-radius: 10px;
+}
+
+.cp-expense-search {
+  display: flex;
+  align-items: center;
+  flex: 1 1 220px;
+  gap: 12px;
+
+  min-width: 0;
+  padding: 12px 14px;
+
+  background: #101116;
+  border: 1px solid #303138;
+  border-radius: 8px;
+
+  color: #92949e;
+}
+
+.cp-expense-search:focus-within {
+  border-color: #d4ad60;
+}
+
+.cp-expense-search svg {
+  flex-shrink: 0;
+}
+
+.cp-expense-search input {
+  width: 100%;
+  min-width: 0;
+
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: #f3f3f5;
+  font-size: 13px;
+  color-scheme: dark;
+}
+
+.cp-expense-search input::placeholder {
+  color: #858790;
+}
+
+/* SELECT */
+
+.cp-expense-toolbar select,
+.cp-expense-add-actions select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 11px 14px;
+
+  background: #101116;
+  border: 1px solid #303138;
+  border-radius: 8px;
+
+  color: #c1c3c9;
+  font-size: 13px;
+  color-scheme: dark;
+  outline: none;
+}
+
+.cp-expense-toolbar select:focus,
+.cp-expense-add-actions select:focus {
+  border-color: #d4ad60;
+}
+
+/* RESET BUTTON */
+
+.cp-expense-reset {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  background: #191a20;
+  border: 1px solid #303138;
+  border-radius: 8px;
+
+  color: #92949e;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cp-expense-reset:hover {
+  color: #d4ad60;
+  border-color: #80683e;
+  background: #29241b;
+}
+
+/* ==================================
+   FILTERED SUMMARY
+================================== */
+
+.cp-expense-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+
+  padding: 8px 3px;
+  margin-bottom: 18px;
+
+  color: #92949e;
+  font-size: 13px;
+}
+
+.cp-expense-summary strong {
+  margin-left: 10px;
+
+  color: #d4ad60;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ==================================
+   EXPENSE TABLE
+================================== */
+
+.cp-expense-table td,
+.cp-expense-table th {
+  padding: 17px 19px;
+  vertical-align: middle;
+}
+
+.cp-expense-car {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cp-expense-car-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+
+  background: #29241b;
+  border: 1px solid #403729;
+  border-radius: 8px;
+
+  color: #d4ad60;
+}
+
+.cp-expense-car strong {
+  color: #eeeeee;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cp-expense-name {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.cp-expense-name svg {
+  color: #858790;
+}
+
+/* EDIT BUTTON */
+
+.cp-expense-edit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 37px;
+  height: 37px;
+
+  background: #29241b;
+  border: 1px solid #493c28;
+  border-radius: 7px;
+
+  color: #d4ad60;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cp-expense-edit:hover {
+  background: #d4ad60;
+  color: #111216;
+  border-color: #d4ad60;
+}
+
+.cp-expenses-page button:focus-visible {
+  outline: 2px solid #d4ad60;
+  outline-offset: 3px;
+}
+
+/* ==================================
+   RESPONSIVE
+================================== */
+
+@media (max-width: 768px) {
+
+  .cp-expense-add-panel {
+    padding: 16px;
+  }
+
+  .cp-expense-add-actions {
+    width: 100%;
+  }
+
+  .cp-expense-add-actions select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .cp-expense-search {
+    flex-basis: 100%;
+  }
+
+  .cp-expense-toolbar select {
+    flex: 1 1 140px;
+    min-width: 0;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .cp-expenses-page .cray-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cp-expenses-page .cray-stat-top {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .cp-expense-add-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cp-expense-add-actions select {
+    width: 100%;
+  }
+
+  .cp-expense-summary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}

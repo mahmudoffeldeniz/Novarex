@@ -1,3 +1,4 @@
+import { BACKEND_ORIGIN } from "../services/apiOrigin";
 
 import React, { useState } from 'react';
 
@@ -32,7 +33,7 @@ export default function CarCard({
 
           {car.imageUrl && failedImage !== car.imageUrl ? (
             <img
-              src={`http://localhost:4000${car.imageUrl}`}
+              src={`${BACKEND_ORIGIN}${car.imageUrl}`}
               alt={car.title}
               onError={() => setFailedImage(car.imageUrl)}
             />

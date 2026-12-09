@@ -975,3 +975,909 @@ body {
 .nv-hero {
   background-color: #090b0e;
 }
+
+
+
+
+/* ==================================
+   CRAY PARK ADMIN PANEL
+================================== */
+
+:root {
+  --cray-bg: #0b0c10;
+  --cray-surface: #15161b;
+  --cray-border: #27282e;
+  --cray-gold: #d4ad60;
+  --cray-text: #f3f3f5;
+  --cray-muted: #858790;
+}
+
+body {
+  margin: 0;
+  background: var(--cray-bg);
+}
+
+.cray-app {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--cray-bg);
+  color: var(--cray-text);
+  font-family: Arial, sans-serif;
+}
+
+.cray-app button {
+  font-family: inherit;
+}
+
+/* ==================================
+   MAIN CONTENT
+================================== */
+
+.cray-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.cray-main-content {
+  flex: 1;
+  padding: 32px;
+}
+
+.cray-page {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* ==================================
+   TOPBAR
+================================== */
+
+.cray-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  min-height: 76px;
+  padding: 12px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  background: #111216;
+  border-bottom: 1px solid var(--cray-border);
+}
+
+.cray-topbar-left,
+.cray-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.cray-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+  color: #aaaaaf;
+
+  cursor: pointer;
+}
+
+.cray-breadcrumb {
+  color: var(--cray-gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cray-breadcrumb-divider {
+  color: #494a51;
+}
+
+.cray-current-page {
+  color: #b1b2ba;
+  font-size: 13px;
+}
+
+/* ==================================
+   USER PROFILE
+================================== */
+
+.cray-topbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cray-user-avatar {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(212, 173, 96, 0.1);
+  border: 1px solid rgba(212, 173, 96, 0.2);
+  border-radius: 10px;
+
+  color: var(--cray-gold);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.cray-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cray-user-info strong {
+  color: #f5f5f5;
+  font-size: 13px;
+}
+
+.cray-user-info small {
+  color: var(--cray-muted);
+  font-size: 11px;
+}
+
+.cray-topbar-logout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px;
+
+  background: transparent;
+  border: 1px solid var(--cray-border);
+  border-radius: 8px;
+
+  color: #9698a1;
+  cursor: pointer;
+}
+
+.cray-topbar-logout:hover {
+  color: #f87171;
+}
+
+/* ==================================
+   PAGE HEADER
+================================== */
+
+.cray-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  margin-bottom: 32px;
+}
+
+.cray-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 13px;
+
+  color: var(--cray-gold);
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.cray-page-heading h1 {
+  margin: 0 0 10px;
+
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.cray-page-heading p {
+  margin: 0;
+
+  color: var(--cray-muted);
+  font-size: 14px;
+}
+
+/* ==================================
+   BUTTONS
+================================== */
+
+.cray-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  padding: 13px 19px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(
+    135deg,
+    #d4ad60,
+    #e4c88d
+  );
+
+  color: #111216;
+
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cray-primary-button:hover {
+  filter: brightness(1.1);
+}
+
+.cray-secondary-button {
+  padding: 10px 15px;
+
+  background: transparent;
+  border: 1px solid var(--cray-border);
+  border-radius: 7px;
+
+  color: var(--cray-gold);
+  font-size: 12px;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cray-secondary-button:hover {
+  border-color: var(--cray-gold);
+  background: rgba(212, 173, 96, 0.05);
+}
+
+/* ==================================
+   STATISTICS
+================================== */
+
+.cray-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+
+  margin-bottom: 28px;
+}
+
+.cray-stat-card {
+  min-width: 0;
+  padding: 22px;
+
+  background: var(--cray-surface);
+  border: 1px solid var(--cray-border);
+  border-radius: 11px;
+
+  transition: 0.2s;
+}
+
+.cray-stat-card:hover {
+  border-color: rgba(212, 173, 96, 0.4);
+}
+
+.cray-stat-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cray-stat-top > span {
+  color: #9a9ca5;
+  font-size: 12px;
+}
+
+.cray-stat-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(212, 173, 96, 0.08);
+  border-radius: 9px;
+
+  color: var(--cray-gold);
+}
+
+.cray-stat-card h2 {
+  margin: 19px 0 12px;
+
+  color: var(--cray-gold);
+
+  font-size: clamp(20px, 2vw, 29px);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.cray-stat-card p {
+  margin: 0;
+
+  color: #72747e;
+  font-size: 11px;
+}
+
+/* ==================================
+   CONTENT PANEL
+================================== */
+
+.cray-content-panel {
+  background: var(--cray-surface);
+  border: 1px solid var(--cray-border);
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+.cray-panel-heading {
+  padding: 23px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  border-bottom: 1px solid var(--cray-border);
+}
+
+.cray-panel-heading h2 {
+  margin: 0 0 8px;
+
+  color: #eeeeee;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.cray-panel-heading p {
+  margin: 0;
+
+  color: var(--cray-muted);
+  font-size: 12px;
+}
+
+/* ==================================
+   TABLE
+================================== */
+
+.cray-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.cray-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.cray-table th {
+  padding: 17px 23px;
+
+  background: #191a20;
+
+  color: #83858f;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.cray-table td {
+  padding: 20px 23px;
+
+  border-bottom: 1px solid #24252b;
+
+  color: #c8c9ce;
+  font-size: 13px;
+}
+
+.cray-table tbody tr:hover {
+  background: #1a1b21;
+}
+
+.cray-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cray-table .cray-money {
+  color: var(--cray-gold);
+  font-weight: 600;
+}
+
+/* ==================================
+   CARS PAGE
+================================== */
+
+.cray-fleet-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 17px 0;
+  margin-bottom: 22px;
+
+  border-bottom: 1px solid var(--cray-border);
+
+  color: var(--cray-gold);
+  font-size: 13px;
+}
+
+.cray-app .cray-car-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+}
+
+/* ==================================
+   EMPTY PAGE
+================================== */
+
+.cray-empty,
+.cray-coming-soon {
+  min-height: 300px;
+  padding: 40px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  background: var(--cray-surface);
+  border: 1px solid var(--cray-border);
+  border-radius: 11px;
+
+  color: var(--cray-muted);
+  text-align: center;
+}
+
+.cray-empty svg {
+  color: var(--cray-gold);
+}
+
+.cray-empty h3,
+.cray-coming-soon h2 {
+  margin: 0;
+
+  color: #eeeeee;
+  font-size: 23px;
+}
+
+.cray-coming-soon p,
+.cray-empty p {
+  color: var(--cray-muted);
+  font-size: 13px;
+}
+
+.cray-coming-icon {
+  width: 90px;
+  height: 90px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 12px;
+
+  border-radius: 20px;
+
+  background: rgba(212, 173, 96, 0.08);
+  color: var(--cray-gold);
+}
+
+/* ==================================
+   LOADING AND ERROR
+================================== */
+
+.cray-loading,
+.cray-error {
+  padding: 16px 20px;
+  margin-bottom: 20px;
+
+  background: var(--cray-surface);
+  border: 1px solid var(--cray-border);
+  border-radius: 8px;
+
+  color: var(--cray-gold);
+  font-size: 13px;
+}
+
+.cray-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  color: #f87171;
+}
+
+.cray-error button {
+  background: transparent;
+  border: 1px solid #f87171;
+  border-radius: 6px;
+
+  padding: 7px 12px;
+
+  color: #f87171;
+}
+
+/* ==================================
+   FOOTER
+================================== */
+
+.cray-main-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  padding: 22px 32px;
+
+  border-top: 1px solid var(--cray-border);
+
+  color: #676973;
+  font-size: 11px;
+}
+
+/* ==================================
+   RESPONSIVE
+================================== */
+
+@media (max-width: 1400px) {
+  .cray-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cray-app .cray-car-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 991px) {
+  .cray-app {
+    flex-direction: column;
+  }
+
+  .cray-app .cray-sidebar {
+    display: none;
+  }
+
+  .cray-app.cray-sidebar-open .cray-sidebar {
+    display: flex;
+
+    position: static;
+
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+  }
+
+  .cray-main {
+    width: 100%;
+  }
+
+  .cray-menu-toggle {
+    display: inline-flex;
+  }
+
+  .cray-topbar {
+    padding: 15px 20px;
+  }
+
+  .cray-main-content {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cray-main-content {
+    padding: 16px;
+  }
+
+  .cray-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cray-page-heading h1 {
+    font-size: 28px;
+  }
+
+  .cray-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .cray-stat-card {
+    padding: 14px;
+  }
+
+  .cray-stat-top {
+    align-items: flex-start;
+    flex-direction: column-reverse;
+  }
+
+  .cray-stat-card h2 {
+    font-size: 21px;
+  }
+
+  .cray-app .cray-car-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cray-breadcrumb,
+  .cray-breadcrumb-divider,
+  .cray-user-info {
+    display: none;
+  }
+
+  .cray-main-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cray-panel-heading {
+    padding: 15px;
+  }
+}
+
+/* CRAY PARK CAR CARD FIX */
+
+.cray-car-grid .card {
+  --bs-card-bg: #15161b;
+  --bs-card-color: #eeeeee;
+
+  background: #15161b !important;
+  color: #eeeeee !important;
+
+  border: 1px solid #27282e;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.cray-car-grid .card-body {
+  background: #15161b !important;
+  color: #eeeeee !important;
+  padding: 22px;
+}
+
+.cray-car-grid .card-title {
+  color: #ffffff !important;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.cray-car-grid .text-muted {
+  color: #92949e !important;
+}
+
+.cray-car-grid .text-success {
+  color: #d4ad60 !important;
+}
+
+.cray-car-grid .badge {
+  background: rgba(212, 173, 96, 0.1) !important;
+  color: #d4ad60 !important;
+}
+
+.cray-car-grid .list-group-item {
+  background: transparent !important;
+  color: #eeeeee !important;
+  border-color: #27282e !important;
+}
+
+.cray-car-grid .card-footer {
+  background: #15161b !important;
+  border-color: #27282e;
+}
+
+/* ==================================
+   CRAY PARK — DARK CAR CARDS
+================================== */
+
+.cray-car-grid .car-card {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+
+  background: #15161b !important;
+  color: #ffffff !important;
+
+  border: 1px solid #303037 !important;
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  transition: all 0.25s ease;
+}
+
+.cray-car-grid .car-card:hover {
+  transform: translateY(-3px);
+  border-color: #80683e !important;
+}
+
+.cray-car-grid .car-image {
+  position: relative;
+
+  height: 220px;
+  width: 100%;
+
+  background: #101216;
+  overflow: hidden;
+}
+
+.cray-car-grid .car-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cray-car-grid .car-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  padding: 20px;
+
+  background: #15161b !important;
+  color: #ffffff !important;
+}
+
+.cray-car-grid .car-content h3 {
+  color: #ffffff !important;
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0 0 20px;
+}
+
+/* EXPENSES */
+
+.cray-car-grid .expense-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  padding: 14px 12px;
+
+  background: rgba(212, 173, 96, 0.07) !important;
+  border: 1px solid rgba(212, 173, 96, 0.15);
+  border-radius: 8px;
+}
+
+.cray-car-grid .expense-heading span:first-child {
+  color: #a4a6ad !important;
+  font-size: 12px;
+}
+
+.cray-car-grid .expense-heading span:last-child {
+  background: transparent !important;
+  color: #d4ad60 !important;
+
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.cray-car-grid .expense-list {
+  max-height: 220px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+}
+
+.cray-car-grid .expense-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 0;
+
+  background: transparent !important;
+  border-bottom: 1px solid #292b30 !important;
+
+  color: #c1c3c9 !important;
+}
+
+.cray-car-grid .expense-item strong {
+  color: #d4ad60 !important;
+}
+
+.cray-car-grid .expense-item small {
+  color: #92949e !important;
+}
+
+.cray-car-grid .no-expenses {
+  color: #92949e;
+}
+
+/* FOOTER */
+
+.cray-car-grid .car-footer {
+  margin-top: auto;
+  padding-top: 16px;
+
+  background: transparent !important;
+  border-top: 1px solid #292b30 !important;
+}
+
+.cray-car-grid .car-footer > span {
+  color: #92949e;
+}
+
+/* BUTTONS */
+
+.cray-car-grid .car-actions button {
+  padding: 8px 13px;
+  border-radius: 7px;
+  transition: 0.2s;
+}
+
+.cray-car-grid .car-actions button:first-child {
+  background: rgba(212, 173, 96, 0.08) !important;
+  color: #d4ad60 !important;
+  border: 1px solid #77613c !important;
+}
+
+.cray-car-grid .car-actions button:first-child:hover {
+  background: #d4ad60 !important;
+  color: #111216 !important;
+}
+
+.cray-car-grid .car-actions button:last-child {
+  background: rgba(220, 90, 90, 0.06) !important;
+  color: #e08080 !important;
+  border: 1px solid #573333 !important;
+}
+
+.cray-car-grid .car-actions button:last-child:hover {
+  background: #a93434 !important;
+  color: #ffffff !important;
+}
+
+/* GRID */
+
+.cray-app .cray-car-grid {
+  padding: 0;
+  align-items: stretch;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .cray-car-grid .car-image {
+    height: 210px;
+  }
+
+  .cray-car-grid .car-content {
+    padding: 16px;
+  }
+
+}

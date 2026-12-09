@@ -1,0 +1,495 @@
+
+/* ==================================
+   CRAY PARK - DRIVERS
+================================== */
+
+.cp-driver-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+/* STATISTICS */
+
+.cp-driver-stat-icon {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+}
+
+.cp-driver-stat-icon.gold {
+  color: #d4ad60;
+  background: rgba(212, 173, 96, 0.09);
+}
+
+.cp-driver-stat-icon.green {
+  color: #45c58b;
+  background: rgba(69, 197, 139, 0.09);
+}
+
+.cp-driver-stat-icon.red {
+  color: #ef9292;
+  background: rgba(239, 146, 146, 0.09);
+}
+
+/* ==================================
+   TOOLBAR
+================================== */
+
+.cp-driver-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+
+  padding: 15px;
+  margin-bottom: 20px;
+
+  background: #15161b;
+  border: 1px solid #27282e;
+  border-radius: 10px;
+}
+
+.cp-driver-search {
+  display: flex;
+  align-items: center;
+  flex: 1 1 230px;
+  gap: 12px;
+
+  min-width: 0;
+  padding: 12px 14px;
+
+  background: #101116;
+  border: 1px solid #303138;
+  border-radius: 8px;
+
+  color: #92949e;
+}
+
+.cp-driver-search:focus-within {
+  border-color: #d4ad60;
+}
+
+.cp-driver-search input {
+  width: 100%;
+  min-width: 0;
+
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: #f3f3f5;
+  font-size: 13px;
+  color-scheme: dark;
+}
+
+.cp-driver-search input::placeholder {
+  color: #92949e;
+}
+
+.cp-driver-filter {
+  padding: 12px 16px;
+
+  background: #101116;
+  border: 1px solid #303138;
+  border-radius: 8px;
+
+  color: #c1c3c9;
+  font-size: 13px;
+  color-scheme: dark;
+  outline: none;
+}
+
+.cp-driver-filter:focus {
+  border-color: #d4ad60;
+}
+
+.cp-driver-count {
+  color: #92949e;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* ==================================
+   TABLE
+================================== */
+
+.cp-driver-table th,
+.cp-driver-table td {
+  padding: 17px 15px;
+  vertical-align: middle;
+}
+
+.cp-driver-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cp-driver-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+
+  background: #29241b;
+  border: 1px solid #493c28;
+  border-radius: 10px;
+
+  color: #d4ad60;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.cp-driver-profile strong {
+  display: block;
+  color: #f3f3f5;
+  font-size: 13px;
+}
+
+.cp-driver-profile small {
+  display: block;
+  margin-top: 5px;
+  color: #92949e;
+  font-size: 11px;
+}
+
+.cp-driver-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cp-driver-info svg {
+  flex-shrink: 0;
+  color: #858790;
+}
+
+/* ==================================
+   STATUS
+================================== */
+
+.cp-driver-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 7px 11px;
+  border-radius: 6px;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.cp-driver-status > span {
+  width: 6px;
+  height: 6px;
+  background: currentColor;
+  border-radius: 50%;
+}
+
+.cp-driver-status.active {
+  background: rgba(69, 197, 139, 0.1);
+  color: #45c58b;
+}
+
+.cp-driver-status.passive {
+  background: rgba(239, 146, 146, 0.1);
+  color: #ef9292;
+}
+
+/* ==================================
+   ACTIONS
+================================== */
+
+.cp-driver-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.cp-driver-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 37px;
+  height: 37px;
+
+  background: #191a20;
+  border: 1px solid #303138;
+  border-radius: 7px;
+
+  color: #a4a6af;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cp-driver-actions button:hover {
+  background: #29241b;
+  border-color: #80683e;
+  color: #d4ad60;
+}
+
+.cp-driver-actions button.edit {
+  color: #d4ad60;
+}
+
+.cp-driver-actions button.delete {
+  color: #ef9292;
+}
+
+.cp-driver-actions button.delete:hover {
+  background: #382123;
+  border-color: #8a4545;
+  color: #ffaaaa;
+}
+
+/* ==================================
+   DRIVER MODAL
+================================== */
+
+.cp-driver-modal {
+  position: fixed;
+  inset: 0;
+
+  width: min(760px, calc(100% - 30px));
+  max-height: 90vh;
+  max-height: 90dvh;
+
+  margin: auto;
+  padding: 0;
+
+  background: #15161b;
+  border: 1px solid #80683e;
+  border-radius: 15px;
+
+  color: #f3f3f5;
+  color-scheme: dark;
+
+  overflow-y: auto;
+
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.65);
+}
+
+.cp-driver-modal::backdrop {
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(5px);
+}
+
+.cp-driver-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  padding: 23px;
+
+  border-bottom: 1px solid #303138;
+}
+
+.cp-driver-modal-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #d4ad60;
+}
+
+.cp-driver-modal-heading h2 {
+  color: #d4ad60;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.cp-driver-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 35px;
+  height: 35px;
+
+  background: #202127;
+  border: 1px solid #303138;
+  border-radius: 7px;
+
+  color: #92949e;
+  cursor: pointer;
+}
+
+.cp-driver-close:hover {
+  color: #ffffff;
+}
+
+.cp-driver-modal-body {
+  padding: 24px;
+}
+
+.cp-driver-modal fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.cp-driver-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cp-driver-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+}
+
+.cp-driver-field > span {
+  color: #c1c3c9;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.cp-driver-field input,
+.cp-driver-field select,
+.cp-driver-field textarea {
+  width: 100%;
+  min-height: 45px;
+  padding: 12px 14px;
+
+  background: #101116;
+  border: 1px solid #303138;
+  border-radius: 7px;
+
+  color: #f3f3f5;
+  font-size: 14px;
+  color-scheme: dark;
+
+  outline: none;
+  transition: 0.2s;
+}
+
+.cp-driver-field input:focus,
+.cp-driver-field select:focus,
+.cp-driver-field textarea:focus {
+  border-color: #d4ad60;
+  box-shadow: 0 0 0 3px rgba(212, 173, 96, 0.07);
+}
+
+.cp-driver-field input::placeholder,
+.cp-driver-field textarea::placeholder {
+  color: #71737d;
+}
+
+.cp-driver-field textarea {
+  resize: vertical;
+}
+
+.cp-driver-field :disabled {
+  opacity: 0.8;
+}
+
+.cp-driver-notes {
+  margin-top: 20px;
+}
+
+/* MODAL FOOTER */
+
+.cp-driver-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+
+  padding: 20px 24px;
+
+  border-top: 1px solid #303138;
+}
+
+/* ERRORS */
+
+.cp-driver-error {
+  padding: 13px 15px;
+  margin-bottom: 20px;
+
+  background: rgba(239, 146, 146, 0.08);
+  border: 1px solid #663c3c;
+  border-radius: 7px;
+
+  color: #ef9292;
+  font-size: 13px;
+}
+
+.cp-drivers-page button:disabled,
+.cp-driver-modal button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cp-drivers-page button:focus-visible,
+.cp-driver-modal button:focus-visible {
+  outline: 2px solid #d4ad60;
+  outline-offset: 3px;
+}
+
+/* ==================================
+   RESPONSIVE
+================================== */
+
+@media (max-width: 768px) {
+
+  .cp-driver-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cp-driver-stats .cray-stat-top {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .cp-driver-search {
+    flex-basis: 100%;
+  }
+
+  .cp-driver-filter {
+    flex: 1;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .cp-driver-form-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cp-driver-modal-header,
+  .cp-driver-modal-body,
+  .cp-driver-modal-footer {
+    padding: 17px;
+  }
+
+  .cp-driver-modal-heading h2 {
+    font-size: 17px;
+  }
+
+  .cp-driver-modal-footer {
+    flex-wrap: wrap;
+  }
+
+}

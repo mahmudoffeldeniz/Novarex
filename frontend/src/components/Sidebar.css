@@ -1,0 +1,359 @@
+
+/* =========================
+   CRAY PARK SIDEBAR
+========================= */
+
+.cray-sidebar {
+  width: 265px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #111216;
+  border-right: 1px solid #25262c;
+  color: #ffffff;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+}
+
+.cray-sidebar * {
+  box-sizing: border-box;
+}
+
+/* =========================
+   BRAND
+========================= */
+
+.cray-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 30px 20px;
+  border-bottom: 1px solid #25262c;
+}
+
+.cray-brand-logo {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    135deg,
+    #e8cc91,
+    #b68b39
+  );
+
+  border-radius: 11px;
+  color: #111216;
+
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: -1px;
+
+  box-shadow: 0 4px 18px rgba(212, 173, 96, 0.15);
+}
+
+.cray-brand-text h2 {
+  margin: 0 0 5px;
+
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  white-space: nowrap;
+
+  color: #d4ad60;
+}
+
+.cray-brand-text span {
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 1.8px;
+  white-space: nowrap;
+
+  color: #777981;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.cray-sidebar-menu {
+  flex: 1;
+  padding: 27px 14px;
+}
+
+.cray-menu-heading {
+  margin-bottom: 17px;
+  padding-left: 13px;
+
+  color: #64666f;
+
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.7px;
+}
+
+.cray-sidebar-link {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 13px;
+  margin-bottom: 6px;
+
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+  color: #9698a1;
+  text-align: left;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cray-sidebar-link svg {
+  flex-shrink: 0;
+}
+
+.cray-link-label {
+  flex: 1;
+}
+
+.cray-sidebar-link:hover {
+  background: #1c1d23;
+  color: #ffffff;
+}
+
+.cray-sidebar-link.active {
+  color: #d4ad60;
+  background: rgba(212, 173, 96, 0.09);
+  border-color: rgba(212, 173, 96, 0.17);
+}
+
+.cray-sidebar-link.active::before {
+  content: "";
+
+  position: absolute;
+  left: 0;
+  top: 10px;
+  bottom: 10px;
+
+  width: 3px;
+  border-radius: 4px;
+
+  background: #d4ad60;
+}
+
+.cray-link-arrow {
+  color: #d4ad60;
+}
+
+.cray-sidebar-link:focus-visible,
+.cray-logout-button:focus-visible {
+  outline: 2px solid #d4ad60;
+  outline-offset: 2px;
+}
+
+/* =========================
+   PROFILE
+========================= */
+
+.cray-sidebar-bottom {
+  padding: 17px 14px;
+}
+
+.cray-profile {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 13px 10px;
+
+  background: #191a20;
+  border: 1px solid #292a31;
+  border-radius: 9px;
+}
+
+.cray-profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+
+  background: rgba(212, 173, 96, 0.1);
+  border-radius: 8px;
+
+  color: #d4ad60;
+}
+
+.cray-profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.cray-profile-info strong {
+  color: #eeeeee;
+  font-size: 13px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cray-profile-info span {
+  color: #777981;
+  font-size: 11px;
+}
+
+/* =========================
+   LOGOUT
+========================= */
+
+.cray-logout-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 7px;
+
+  color: #9698a1;
+
+  font-size: 13px;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.cray-logout-button:hover {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.07);
+  border-color: rgba(248, 113, 113, 0.1);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.cray-sidebar-footer {
+  margin-top: 17px;
+  padding: 18px 9px 4px;
+
+  border-top: 1px solid #25262c;
+}
+
+.cray-system-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #9698a1;
+  font-size: 11px;
+}
+
+.cray-status-dot {
+  display: block;
+
+  width: 7px;
+  height: 7px;
+
+  background: #d4ad60;
+  border-radius: 50%;
+}
+
+.cray-sidebar-footer p {
+  margin: 13px 0 5px;
+
+  color: #676971;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+.cray-sidebar-footer > span {
+  color: #555760;
+  font-size: 10px;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+.cray-sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.cray-sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cray-sidebar::-webkit-scrollbar-thumb {
+  background: #353239;
+  border-radius: 10px;
+}
+/* SIDEBAR SIZE FIX */
+
+.cray-sidebar {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.cray-sidebar-brand {
+  flex-shrink: 0;
+  padding: 22px 18px;
+}
+
+.cray-sidebar-menu {
+  flex: 1 0 auto;
+  padding: 18px 12px;
+}
+
+.cray-sidebar-link {
+  min-height: 42px;
+  padding: 10px 12px;
+  margin-bottom: 4px;
+}
+
+.cray-sidebar-bottom {
+  flex-shrink: 0;
+  padding: 12px;
+}
+
+.cray-sidebar-footer {
+  margin-top: 10px;
+  padding-top: 12px;
+}
+
+.cray-profile {
+  padding: 10px;
+}

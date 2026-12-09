@@ -1,3 +1,4 @@
+import { BACKEND_ORIGIN } from "../services/apiOrigin";
 
 import React, { useEffect, useRef, useState } from 'react';
 import './CarDetails.css';
@@ -186,7 +187,7 @@ export default function CarDetails({ car, onClose }) {
       <header className="nv-details-header">
 
         <div>
-          <strong>NOVAREX</strong>
+          <strong>CRAY PARK</strong>
           <small>VEHICLE DETAILS</small>
         </div>
 
@@ -209,7 +210,7 @@ export default function CarDetails({ car, onClose }) {
 
             {car.imageUrl ? (
               <img
-                src={`http://localhost:4000${car.imageUrl}`}
+                src={`${BACKEND_ORIGIN}${car.imageUrl}`}
                 alt={car.title}
                 onError={e => {
                   e.currentTarget.style.display = 'none';
@@ -220,7 +221,7 @@ export default function CarDetails({ car, onClose }) {
             )}
 
             <div className="nv-details-image-overlay">
-              NOVAREX COLLECTION
+              CRAY PARK COLLECTION
             </div>
 
           </div>

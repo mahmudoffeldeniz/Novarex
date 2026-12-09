@@ -1,3 +1,4 @@
+import { BACKEND_ORIGIN } from "../services/apiOrigin";
 
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
@@ -130,12 +131,12 @@ export default function AddCarModal({
 
       if (initial) {
         res = await axios.put(
-          `http://localhost:4000/api/cars/${initial.id}`,
+          `${BACKEND_ORIGIN}/api/cars/${initial.id}`,
           fd
         );
       } else {
         res = await axios.post(
-          'http://localhost:4000/api/cars',
+          `${BACKEND_ORIGIN}/api/cars`,
           fd
         );
       }
